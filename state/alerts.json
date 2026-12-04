@@ -1,6 +1,6 @@
 {
   "lastReport": "2026-11-30",
-  "btc85": false,
-  "fng10": false,
+  "btc85": true,
+  "fng10": true,
   "btc20": false
 }
